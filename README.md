@@ -23,7 +23,8 @@ solar-tracker-arduino/
 ├── firmware/solar_tracker/solar_tracker.ino   # прошивка Arduino
 ├── simulation/
 │   ├── README.md                              # як запустити симуляцію
-│   └── wokwi/                                 # готовий проєкт Wokwi
+│   ├── wokwi/                                 # готовий проєкт Wokwi
+│   └── simavr/                                # автотест прошивки в емуляторі AVR
 │       ├── sketch.ino
 │       ├── diagram.json
 │       └── libraries.txt

@@ -1,0 +1,13 @@
+SNAP S1_equal_500 t=3.0 pulse=1472us angle=90.0 | U= 6.00V  A=090  | L0975 R0975 OK  
+SNAP S2a_left_bright_moving t=4.2 pulse=1863us angle=127.9 | U= 6.00V  A=125  | L0989 R0949 TRK 
+SNAP S2b_equalized_stop t=6.5 pulse=1874us angle=128.9 | U= 6.00V  A=129  | L0975 R0975 OK  
+SNAP S2c_left_bright_limit t=10.0 pulse=2296us angle=169.9 | U= 6.00V  A=170  | L0989 R0949 TRK 
+SNAP S4_deadband t=13.0 pulse=2296us angle=169.9 | U= 6.00V  A=170  | L0976 R0974 OK  
+SNAP S5_right_bright t=20.0 pulse=647us angle=9.9 | U= 6.00V  A=010  | L0949 R0989 TRK 
+SNAP S6_night t=26.0 pulse=1472us angle=90.0 | U= 6.00V  A=090  | L0172 R0172 NGT 
+SNAP V_0 t=27.5 pulse=1460us angle=88.9 | U= 0.00V  A=089  | L0975 R0975 OK  
+SNAP V_1000 t=29.0 pulse=1461us angle=88.9 | U= 2.99V  A=089  | L0975 R0975 OK  
+SNAP V_2000 t=30.5 pulse=1460us angle=88.9 | U= 6.00V  A=089  | L0975 R0975 OK  
+SNAP V_2500 t=32.0 pulse=1460us angle=88.9 | U= 7.49V  A=089  | L0975 R0975 OK  
+SNAP V_4000 t=33.5 pulse=1461us angle=88.9 | U=11.99V  A=089  | L0975 R0975 OK  
+SNAP V_5000 t=35.0 pulse=1460us angle=88.9 | U=15.00V  A=089  | L0975 R0975 OK  
