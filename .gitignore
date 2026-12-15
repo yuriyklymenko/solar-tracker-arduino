@@ -1,0 +1,9 @@
+# Arduino / PlatformIO build output
+build/
+*.hex
+*.elf
+*.bin
+.pio/
+.vscode/
+# macOS
+.DS_Store

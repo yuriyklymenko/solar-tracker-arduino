@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Klymenko Yurii, MT-340",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 150, "left": 0, "attrs": {} },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldrL", "top": -60, "left": -150, "attrs": { "lux": "500" } },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldrR", "top": -60, "left": 200, "attrs": { "lux": "500" } },
+    { "type": "wokwi-servo", "id": "servo", "top": 20, "left": 420, "attrs": {} },
+    { "type": "wokwi-lcd1602", "id": "lcd", "top": 420, "left": 260, "attrs": { "pins": "i2c" } },
+    { "type": "wokwi-potentiometer", "id": "pot", "top": 420, "left": -80, "attrs": {} }
+  ],
+  "connections": [
+    [ "ldrL:VCC", "uno:5V", "red", [] ],
+    [ "ldrL:GND", "uno:GND.1", "black", [] ],
+    [ "ldrL:AO", "uno:A0", "green", [] ],
+    [ "ldrR:VCC", "uno:5V", "red", [] ],
+    [ "ldrR:GND", "uno:GND.1", "black", [] ],
+    [ "ldrR:AO", "uno:A1", "blue", [] ],
+    [ "servo:V+", "uno:5V", "red", [] ],
+    [ "servo:GND", "uno:GND.2", "black", [] ],
+    [ "servo:PWM", "uno:9", "orange", [] ],
+    [ "lcd:VCC", "uno:5V", "red", [] ],
+    [ "lcd:GND", "uno:GND.2", "black", [] ],
+    [ "lcd:SDA", "uno:A4", "purple", [] ],
+    [ "lcd:SCL", "uno:A5", "gray", [] ],
+    [ "pot:VCC", "uno:5V", "red", [] ],
+    [ "pot:GND", "uno:GND.3", "black", [] ],
+    [ "pot:SIG", "uno:A2", "yellow", [] ]
+  ],
+  "dependencies": {}
+}
